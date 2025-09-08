@@ -1,7 +1,6 @@
 
 
 import {
-  ChakraProvider,
   Box,
   Heading,
   Input,
@@ -24,7 +23,7 @@ import {
   useDisclosure,
   Textarea,
 } from '@chakra-ui/react';
-import React, { useState } from 'react';
+import { useState } from 'react';
 import type { Todo } from './model/Todo';
 import './App.css';
 import './custom-style.css';
