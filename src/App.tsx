@@ -25,17 +25,11 @@ import {
   Textarea,
 } from '@chakra-ui/react';
 import React, { useState } from 'react';
+import type { Todo } from './model/Todo';
 import './App.css';
 import './custom-style.css';
 
 
-interface Todo {
-  item: string;
-  created: string;
-  target: string;
-  status: string;
-  reason?: string;
-}
 
 import { Menu, MenuButton, MenuList, MenuItem, IconButton } from '@chakra-ui/react';
 import { FiMoreHorizontal } from 'react-icons/fi';
